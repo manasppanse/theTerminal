@@ -6,7 +6,6 @@ build-backend = "hatchling.build"
 name = "theterminal"
 version = "1.0.0"
 description = "Security-Focused One-Shot CLI for Querying theArchives."
-readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.28.1,<1.0.0",
@@ -24,9 +23,11 @@ packages = ["src/theterminal"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
+testpaths = ["tests"]
 
 [dependency-groups]
 dev = [
+    "pytest>=8.3.5,<9.0.0",
     "ruff>=0.15.12",
     "ty>=0.0.32",
 ]
